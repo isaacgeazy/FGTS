@@ -1,0 +1,14 @@
+C:\Users\Isaac\Estudos\FGTS\bin\Debug\net10.0\FGTS.exe
+C:\Users\Isaac\Estudos\FGTS\bin\Debug\net10.0\FGTS.deps.json
+C:\Users\Isaac\Estudos\FGTS\bin\Debug\net10.0\FGTS.runtimeconfig.json
+C:\Users\Isaac\Estudos\FGTS\bin\Debug\net10.0\FGTS.dll
+C:\Users\Isaac\Estudos\FGTS\bin\Debug\net10.0\FGTS.pdb
+C:\Users\Isaac\Estudos\FGTS\obj\Debug\net10.0\FGTS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Isaac\Estudos\FGTS\obj\Debug\net10.0\FGTS.AssemblyInfoInputs.cache
+C:\Users\Isaac\Estudos\FGTS\obj\Debug\net10.0\FGTS.AssemblyInfo.cs
+C:\Users\Isaac\Estudos\FGTS\obj\Debug\net10.0\FGTS.csproj.CoreCompileInputs.cache
+C:\Users\Isaac\Estudos\FGTS\obj\Debug\net10.0\FGTS.dll
+C:\Users\Isaac\Estudos\FGTS\obj\Debug\net10.0\refint\FGTS.dll
+C:\Users\Isaac\Estudos\FGTS\obj\Debug\net10.0\FGTS.pdb
+C:\Users\Isaac\Estudos\FGTS\obj\Debug\net10.0\FGTS.genruntimeconfig.cache
+C:\Users\Isaac\Estudos\FGTS\obj\Debug\net10.0\ref\FGTS.dll

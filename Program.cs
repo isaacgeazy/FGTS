@@ -1,0 +1,10 @@
+﻿Console.Clear();
+Console.WriteLine("-- Calcule a parcela do seu FGTS --");
+Console.WriteLine();
+Console.Write("Salário(R$).: ");
+string s = Console.ReadLine();
+double salario = Convert.ToDouble(s);
+double porcentagem = 8.00;
+double resultado = salario * (porcentagem / 100.0);
+Console.WriteLine();
+Console.WriteLine("FGTS: R$ " + Math.Round(resultado, 1));
